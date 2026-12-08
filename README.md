@@ -146,7 +146,7 @@ Projects are being added as they develop. You can follow that progress on my [Gi
   <a href="https://github.com/samunnatdev">
     <img src="https://img.shields.io/badge/GitHub-003049?style=for-the-badge&logo=github&logoColor=F3E9D2&labelColor=6B705C" alt="GitHub profile" />
   </a>
-  <a href="https://www.linkedin.com/in/samunnat-tuladhar-3528b0408/">
+  <a href="https://www.linkedin.com/in/samunnat-tuladhar">
     <img src="https://img.shields.io/badge/LinkedIn-003049?style=for-the-badge&logo=linkedin&logoColor=F3E9D2&labelColor=6B705C" alt="LinkedIn profile" />
   </a>
   <a href="mailto:samunnat.dev@gmail.com">
